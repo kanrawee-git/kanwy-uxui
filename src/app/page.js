@@ -84,11 +84,7 @@ export default function Home() {
           คัดสรรเมล็ดกาแฟคุณภาพ ชงสดใหม่ในบรรยากาศสบาย ๆ ที่ Kanwy
         </p>
         <div className="mt-8 flex justify-center gap-4">
-          <Link
-            href="#menu"
-            className="rounded-full bg-emerald-800 px-6 py-3 text-base font-medium text-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:bg-[#83E68E] hover:shadow-xl">
-              ดูเมนูแนะนำ
-          </Link>
+          <Button>ดูเมนูแนะนำ</Button>
           <Link
             href="/about"
             className="rounded-full border border-emerald-800/30 bg-white/70 px-6 py-3 text-base font-medium text-emerald-950 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl"
@@ -106,7 +102,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/espresso.jpg"
+                src="/image/espresso.jpg"
                 alt="Espresso"
                 width={400}
                 height={300}
@@ -135,7 +131,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/americano.png"
+                src="/image/americano.png"
                 alt="Americano"
                 width={400}
                 height={300}
@@ -164,7 +160,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/latte.jpg"
+                src="/image/latte.jpg"
                 alt="Latte"
                 width={400}
                 height={300}
@@ -193,7 +189,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/cappuccino.jpg"
+                src="/image/cappuccino.jpg"
                 alt="Cappuccino"
                 width={400}
                 height={300}
@@ -222,7 +218,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/mocha.jpg"
+                src="/image/mocha.jpg"
                 alt="Mocha"
                 width={400}
                 height={300}
@@ -251,7 +247,7 @@ export default function Home() {
           <div className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-emerald-200/70 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-black/10">
             <div>
               <Image
-                src="/img/matcha-latte.jpg"
+                src="/image/matcha-latte.jpg"
                 alt="Matcha Latte"
                 width={400}
                 height={300}
